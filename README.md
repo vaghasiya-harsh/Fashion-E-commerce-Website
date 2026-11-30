@@ -95,7 +95,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vaghasiya-harsh/fashion-.git
 ```
 
 ### 2. Navigate to Project Directory
